@@ -1,0 +1,26 @@
+REPORTE DE INTELIGENCIA DE AMENAZAS - CAMPAÑA "FALSA FACTURA" (EJEMPLO FICTICIO)
+TLP:CLEAR
+
+Resumen:
+Se observó una campaña de phishing dirigida a entidades financieras de Colombia.
+Los correos se enviaron desde facturacion[@]dian-pagos[.]xyz y soporte@banco-seguro.top
+con un adjunto que descarga el malware desde hxxps://dian-pagos[.]xyz/descarga/factura.zip
+y hxxp://185.220.101[.]45/payload.bin
+
+Infraestructura C2:
+- 45.137.21[.]9 (puerto 443)
+- update-checker[.]online
+- cdn-microsoft-update[.]site
+
+La máquina infectada (192.168.1.25) contactó al C2 cada 60 segundos.
+
+Hashes del dropper:
+MD5:    44d88612fea8a8f36de82e1278abb02f
+SHA1:   3395856ce81f2b7382dee72602f798b642f14140
+SHA256: 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+
+Vulnerabilidades explotadas: CVE-2023-23397 y CVE-2024-21412.
+
+Técnicas MITRE ATT&CK:
+T1566.001 (Spearphishing Attachment), T1204.002 (Malicious File),
+T1071.001 (Web Protocols), T1105 (Ingress Tool Transfer).
