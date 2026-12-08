@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ioc-hunter"
+version = "1.0.0"
+description = "Extractor de IOCs para Cyber Threat Intelligence: refang/defang y exportación a JSON, CSV, Markdown y STIX 2.1"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Miguel Reyes Sánchez" }]
+keywords = ["threat-intelligence", "cti", "ioc", "stix", "osint"]
+
+[project.urls]
+Repository = "https://github.com/rsnzzzz/ioc-hunter"
+
+[project.scripts]
+ioc-hunter = "ioc_hunter.cli:main"
+
+[tool.setuptools]
+packages = ["ioc_hunter"]
