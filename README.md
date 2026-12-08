@@ -1,7 +1,7 @@
 # 🔎 IOC Hunter
 
 ![CI](https://github.com/rsnzzzz/ioc-hunter/actions/workflows/ci.yml/badge.svg)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![STIX](https://img.shields.io/badge/STIX-2.1-orange)
 
@@ -46,7 +46,7 @@ Salida (`-f md`):
 | Tipo | Valor |
 |---|---|
 | url | `hxxps://dian-pagos[.]xyz/descarga/factura.zip` |
-| ipv4 | `45.137.21[.]9` |
+| ipv4 | `45[.]137[.]21[.]9` |
 | domain | `update-checker[.]online` |
 | cve | `CVE-2023-23397` |
 | mitre_technique | `T1566.001` |
@@ -65,7 +65,7 @@ print(result.to_dict())
 python -m unittest -v
 ```
 
-Se ejecutan automáticamente con **GitHub Actions** en Python 3.9 – 3.12.
+Se ejecutan automáticamente con **GitHub Actions** en Python 3.10 – 3.13.
 
 ## 🗂️ Estructura
 
